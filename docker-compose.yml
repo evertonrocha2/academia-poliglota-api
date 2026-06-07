@@ -1,0 +1,12 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: academia-mongo
+    ports:
+      - "27017:27017"
+
+  redis:
+    image: redis:7
+    container_name: academia-redis
+    ports:
+      - "6379:6379"
